@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>LogiRace - Марс</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>🚀 LogiRace: Марс</h1>
+  <p>Планета виживання та майбутніх колоній</p>
+  <button onclick="showFacts()">Почати дослідження</button>
+</header>
+
+<section class="content">
+
+  <h2>🌌 Про Марс</h2>
+  <p>
+    Марс — четверта планета від Сонця, відома як "Червона планета".
+    Це один із головних кандидатів для майбутньої колонізації людством.
+  </p>
+
+  <h2>🔥 Основні факти</h2>
+  <ul>
+    <li>Температура: від +20°C до -125°C</li>
+    <li>Гора Олімп — найвища гора в Сонячній системі</li>
+    <li>Доба: 24 години 37 хвилин</li>
+    <li>Атмосфера: 95% CO₂</li>
+  </ul>
+
+  <div id="factsBox"></div>
+
+  <hr>
+
+  <h2>📦 Генератор файлів LogiRace</h2>
+  <p>Створи файл з інформацією про Марс:</p>
+
+  <input id="fileName" placeholder="Назва файлу (наприклад mars)" />
+
+  <div class="buttons">
+    <button onclick="generateFile('txt')">📄 TXT файл</button>
+    <button onclick="generateFile('html')">🌐 HTML файл</button>
+  </div>
+
+  <div id="output"></div>
+
+</section>
+
+<footer>
+  <p>LogiRace © 2026 | Mars Exploration Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
